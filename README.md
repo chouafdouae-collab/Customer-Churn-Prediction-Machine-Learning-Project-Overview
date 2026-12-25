@@ -135,3 +135,21 @@ It provides practical experience in data preprocessing, exploratory data analysi
 
 Aspiring Data Analyst | Machine Learning Enthusiast
 
+## Model Performance
+
+The models were evaluated using:
+
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+
+The best-performing model achieved an accuracy of approximately 79%.
+
+The model showed better performance in predicting customers who do not churn than customers who churn.
+
+## Key Findings
+
+- Customer churn is influenced by contract type and customer tenure.
+- Customers with shorter tenure are more likely to churn.
+- Model evaluation highlights the importance of balancing precision and recall.
