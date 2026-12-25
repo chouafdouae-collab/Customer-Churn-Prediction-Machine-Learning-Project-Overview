@@ -22,7 +22,22 @@ This project aims to answer the following questions:
 ## Dataset
 
 The project uses a telecommunications customer churn dataset.
+## Project Visualizations
 
+### Churn Distribution
+![Churn Distribution](churn_distribution.png)
+
+### Churn by Contract
+![Churn by Contract](churn_by_contract.png)
+
+### Feature Importance
+![Feature Importance](feature_importance.png)
+
+### Confusion Matrices
+![Confusion Matrices](confusion_matrices.png)
+
+### Model Performance Comparison
+![Model Performance](model_performance_comparison.png)
 - Total observations: 7,043
 - Original input features: 19
 - Target variable: `Churn`
